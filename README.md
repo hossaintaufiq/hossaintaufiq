@@ -1,54 +1,43 @@
 
-<div align="center">
+<table width="100%" border="0">
+<tr>
+<td width="55%" valign="middle">
 
 # Hossain Ahmmed Taufiq
 
 ### Backend AI Engineer · Founder · Tech Enthusiast
 
-Building intelligent systems, scalable architectures,  
-and software that solves real-world problems.
+Building intelligent systems, scalable architectures, and software that solves real-world problems.
 
 <br/>
 
-[LinkedIn](https://linkedin.com/in/hossaintaufiq) ·
-[Website](https://softlligence.tech) ·
-[Email](mailto:hossainahmmedtaufiq22@gmail.com)
+<a href="https://linkedin.com/in/hossaintaufiq">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="22" height="22" alt="LinkedIn"/>
+</a>
+&nbsp;&nbsp;
+<a href="mailto:hossainahmmedtaufiq22@gmail.com">
+  <img src="https://cdn.simpleicons.org/gmail/EA4335" width="22" height="22" alt="Email"/>
+</a>
+&nbsp;&nbsp;
+<a href="https://softlligence.tech">
+  <img src="https://cdn.simpleicons.org/googlechrome/4285F4" width="22" height="22" alt="Website"/>
+</a>
 
-<br/>
+</td>
 
-</div>
+<td width="45%" align="center" valign="middle">
+
+<img
+  src="https://api.dicebear.com/9.x/bottts-neutral/svg?seed=HossainTaufiq&backgroundColor=0b1020"
+  width="260"
+  alt="Developer avatar"
+/>
+
+</td>
+</tr>
+</table>
 
 ---
-
-### A little about me
-
-I'm a lifelong tech enthusiast, engineer, and entrepreneur.
-
-I started with full-stack development and gradually found my way into backend engineering, distributed systems, and applied AI.
-
-Currently, I'm building intelligent software, exploring new technologies, and turning ambitious ideas into practical products.
-
-Founder at **[Softlligence Technologies](https://softlligence.tech)**.
-
-I enjoy understanding how things work under the hood, experimenting with ideas, and occasionally making things more complicated than they need to be.
-
----
-
-<div align="center">
-
-```python
-while True:
-    learn()
-    build()
-    break_things()
-    fix_things()
-    repeat()
-```
-
-*Build. Break. Learn. Repeat.*
-
-</div>
-
 
 
 ## 🐍 Contribution Snake
