@@ -28,7 +28,7 @@ Building intelligent systems, scalable architectures, and software that solves r
 <td width="45%" align="center" valign="middle">
 
 <img
-  src="https://api.dicebear.com/9.x/bottts-neutral/svg?seed=HossainTaufiq&backgroundColor=0b1020"
+  src="/assest/ascii-portrait.svg"
   width="260"
   alt="Developer avatar"
 />
