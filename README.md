@@ -65,29 +65,65 @@ Building intelligent systems, scalable architectures, and software that solves r
 ---
 
 
-## 📊 GitHub Metrics
+
+
+
+
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<!-- First row: Stats + Languages -->
+<!-- GitHub Stats & Top Languages -->
 <table>
-<tr>
-<td width="50%" align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=hossaintaufiq&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="100%" alt="GitHub Stats"/>
-</td>
-<td width="50%" align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hossaintaufiq&layout=compact&theme=tokyonight&hide_border=true" width="100%" alt="Top Languages"/>
-</td>
-</tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://github-readme-stats.vercel.app/api?username=hossaintaufiq&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+    </td>
+    <td width="50%" align="center">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hossaintaufiq&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+    </td>
+  </tr>
+</table>
+
+<!-- Language Breakdown -->
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=hossaintaufiq&theme=github_dark" width="100%" alt="Most Used Languages" />
+    </td>
+    <td width="50%" align="center">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=hossaintaufiq&theme=github_dark" width="100%" alt="Repository Languages" />
+    </td>
+  </tr>
 </table>
 
 <br/>
 
-<!-- Second row: Streak -->
-<img src="https://streak-stats.demolab.com?user=hossaintaufiq&theme=tokyonight&hide_border=true" width="80%" alt="GitHub Contribution Streak"/>
+<!-- Contribution Streak -->
+<img src="https://streak-stats.demolab.com?user=hossaintaufiq&theme=tokyonight&hide_border=true" width="70%" alt="GitHub Streak" />
+
+
+
+
+
+<br/>
+<br/>
+
+<!-- Contribution Overview -->
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hossaintaufiq&theme=github_dark" width="100%" alt="Contribution Overview" />
+
+<br/>
 
 </div>
 
-*Thanks for stopping by! Feel free to explore my repositories.*
+---
+
+<div align="center">
+
+*Building, learning, and shipping — one commit at a time.*
 
 </div>
+
+
+
+
