@@ -107,12 +107,7 @@ Building intelligent systems, scalable architectures, and software that solves r
 
 
 <br/>
-<br/>
 
-<!-- Contribution Overview -->
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hossaintaufiq&theme=github_dark" width="100%" alt="Contribution Overview" />
-
-<br/>
 
 </div>
 
