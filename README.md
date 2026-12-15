@@ -5,7 +5,7 @@
 
 # Hossain Ahmmed Taufiq
 
-### Backend AI Engineer · Founder · Tech Enthusiast
+### Applied AI Engineer ·Backend · Founder · Tech Enthusiast
 
 Building intelligent systems, scalable architectures, and software that solves real-world problems.
 
