@@ -1,43 +1,12 @@
 
-<table width="100%" border="0">
-<tr>
-<td width="55%" valign="middle">
-
-# Hossain Ahmmed Taufiq
-
-### Applied AI Engineer ·Backend · Founder · Tech Enthusiast
-
-Building intelligent systems, scalable architectures, and software that solves real-world problems.
-
-<br/>
-
-<a href="https://linkedin.com/in/hossaintaufiq">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="22" height="22" alt="LinkedIn"/>
-</a>
-&nbsp;&nbsp;
-<a href="mailto:hossainahmmedtaufiq22@gmail.com">
-  <img src="https://cdn.simpleicons.org/gmail/EA4335" width="22" height="22" alt="Email"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://softlligence.tech">
-  <img src="https://cdn.simpleicons.org/googlechrome/4285F4" width="22" height="22" alt="Website"/>
-</a>
-
-</td>
-
-<td width="45%" align="center" valign="middle">
 
 <img
-  src="/assest/ascii-portrait.svg"
-  width="260"
-  alt="Developer avatar"
+  src="/assest/profile-banner.svg"
+  width=""
+  alt="Developer Banner"
 />
 
-</td>
-</tr>
-</table>
 
----
 
 
 ## 🐍 Contribution Snake
